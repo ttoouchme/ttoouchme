@@ -12,5 +12,5 @@ Learning C++ from scratch and building my first projects.
 - **OS/Tools:** Windows, Git
 
 ## 💬 Connect with me
-- **Telegram:** [@@maaksymp](https://t.me/@maaksymp)
+- **Telegram:** [@maaksymp](https://t.me/@maaksymp)
 - **Discord:** `.toouchme`
